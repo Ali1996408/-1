@@ -1,0 +1,106 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="Vcq7nthcBsq-DbDrPji8">
+    <mxGraphModel dx="472" dy="279" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="jgR5f98yHAUkS5AD81OT-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; ВКЛЮЧЕНИЕ ПИТАНИЯ&lt;div&gt;&lt;br&gt;&lt;/div&gt;ِ" vertex="1">
+          <mxGeometry height="80" width="120" x="345" y="91" as="geometry" />
+        </mxCell>
+        <mxCell id="jgR5f98yHAUkS5AD81OT-3" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="404" y="171" as="sourcePoint" />
+            <mxPoint x="404" y="219.9" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jgR5f98yHAUkS5AD81OT-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;СТАРТОВАЯ ИНИЦИАЛИЗАЦИЯ&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;STATE_STARTUP&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="349" y="219" as="geometry" />
+        </mxCell>
+        <mxCell id="jgR5f98yHAUkS5AD81OT-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;Запуск вентилятор&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;через Пельтье&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="349" y="279" as="geometry" />
+        </mxCell>
+        <mxCell id="jgR5f98yHAUkS5AD81OT-6" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="410" y="394.46" as="sourcePoint" />
+            <mxPoint x="410" y="339" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ki5EMKMHwiIZTMUQTDf8-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; startup_counter &amp;gt; 10000&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="233" x="264" y="399" as="geometry" />
+        </mxCell>
+        <mxCell id="ki5EMKMHwiIZTMUQTDf8-2" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="409.61" y="455.61" as="sourcePoint" />
+            <mxPoint x="408.38" y="411" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ki5EMKMHwiIZTMUQTDf8-3" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="409" y="456" as="sourcePoint" />
+            <mxPoint x="409" y="474.3" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ki5EMKMHwiIZTMUQTDf8-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;НОРМАЛЬНЫЙ РЕЖИМ&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; STATE_NORMAL&amp;nbsp;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="126" x="349" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="ki5EMKMHwiIZTMUQTDf8-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="105" width="126" x="349" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="ki5EMKMHwiIZTMUQTDf8-7" parent="1" style="text;whiteSpace=wrap;html=1;" value="Измерение T°&amp;nbsp;&lt;br&gt;Управление нагревом&lt;br&gt;&amp;nbsp;Управление охлажд.&lt;br&gt;&amp;nbsp;Отображение T°&amp;nbsp;&lt;br&gt;&amp;nbsp;Изменение уставки&amp;nbsp;&lt;br&gt;&amp;nbsp;Сохранение во Flash" vertex="1">
+          <mxGeometry height="108" width="160" x="349.00021418784985" y="535.0040298507463" as="geometry" />
+        </mxCell>
+        <mxCell id="ki5EMKMHwiIZTMUQTDf8-10" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="410" y="690.46" as="sourcePoint" />
+            <mxPoint x="410" y="635" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ki5EMKMHwiIZTMUQTDf8-11" parent="1" style="text;whiteSpace=wrap;html=1;" value="temp_state != TEMP_STATE_OK" vertex="1">
+          <mxGeometry height="36" width="205" x="328.99853168093864" y="690.0045551601423" as="geometry" />
+        </mxCell>
+        <mxCell id="ki5EMKMHwiIZTMUQTDf8-12" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="409" y="759.46" as="sourcePoint" />
+            <mxPoint x="409" y="704" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ki5EMKMHwiIZTMUQTDf8-14" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="409" y="759" as="sourcePoint" />
+            <mxPoint x="409" y="778" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ki5EMKMHwiIZTMUQTDf8-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&amp;nbsp;ОШИБКА ДАТЧИКА &lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&amp;nbsp;STATE_SENSOR_ERROR&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&amp;nbsp;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="57" width="147" x="335" y="778" as="geometry" />
+        </mxCell>
+        <mxCell id="ki5EMKMHwiIZTMUQTDf8-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;text-align: left;&quot;&gt;Индикация ошибки&amp;nbsp;&lt;/span&gt;&lt;br style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;text-align: left;&quot;&gt;&amp;nbsp;Нагрев ВЫКЛ&amp;nbsp;&lt;/span&gt;&lt;br style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;text-align: left;&quot;&gt;&amp;nbsp;Охлаждение ВЫКЛ&amp;nbsp;&lt;/span&gt;&lt;br style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;text-align: left;&quot;&gt;&amp;nbsp;Отображение &quot;---&quot;&amp;nbsp;&lt;/span&gt;&lt;br style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;text-align: left;&quot;&gt;&amp;nbsp;Просмотр уставки&amp;nbsp;&lt;/span&gt;&lt;br style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;text-align: left;&quot;&gt;&amp;nbsp;Изменение уставки&lt;/span&gt;" vertex="1">
+          <mxGeometry height="105" width="147" x="335" y="835" as="geometry" />
+        </mxCell>
+        <mxCell id="ki5EMKMHwiIZTMUQTDf8-19" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="404" y="992.46" as="sourcePoint" />
+            <mxPoint x="404" y="937" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ki5EMKMHwiIZTMUQTDf8-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="               temp_state == TEMP_STATE_OK" vertex="1">
+          <mxGeometry height="30" width="210" x="308" y="993" as="geometry" />
+        </mxCell>
+        <mxCell id="ki5EMKMHwiIZTMUQTDf8-21" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="405" y="1063.46" as="sourcePoint" />
+            <mxPoint x="405" y="1008" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ki5EMKMHwiIZTMUQTDf8-22" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="405" y="1064" as="sourcePoint" />
+            <mxPoint x="405" y="1083" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ki5EMKMHwiIZTMUQTDf8-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&amp;nbsp;НОРМАЛЬНЫЙ РЕЖИМ&amp;nbsp;&lt;br&gt;STATE_NORMAL&amp;nbsp; &amp;nbsp;&amp;nbsp;" vertex="1">
+          <mxGeometry height="57" width="147" x="331" y="1083" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
